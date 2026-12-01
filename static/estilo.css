@@ -576,3 +576,45 @@ a.colunista-nome { text-decoration: none; }
     linear-gradient(180deg, rgba(20,8,32,0) 60%, rgba(20,8,32,.6) 100%); }
   .car-com-foto .car-texto { max-width: min(900px, 64%); }
 }
+
+/* Câmaras da região */
+.seletor-camaras { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.seletor-camaras a, .seletor-camaras .em-breve { font: 600 .82rem/1 var(--sans); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--borda); color: var(--texto); text-decoration: none; }
+.seletor-camaras a:hover { border-color: var(--destaque); }
+.seletor-camaras a[aria-current="page"] { background: var(--destaque); border-color: var(--destaque); color: var(--fundo); }
+.seletor-camaras .em-breve { color: var(--mudo); border-style: dashed; }
+.seletor-camaras small { font-size: .72em; }
+.cartoes-camaras { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 18px 0 28px; }
+.cartao-camara { display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid var(--borda); border-top: 5px solid var(--destaque); text-decoration: none; color: var(--texto); background: var(--superficie); }
+.cartao-camara strong { font: 700 1.35rem/1.1 var(--serif); }
+.cartao-camara span { font: 700 .78rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--destaque); }
+.cartao-camara.em-breve { border-top-color: var(--borda); color: var(--mudo); }
+.cartao-camara.em-breve span { color: var(--mudo); }
+a.cartao-camara:hover { border-color: var(--destaque); }
+.numeros-camara { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 18px 0 8px; }
+.numeros-camara div { background: var(--painel); padding: 14px; border-left: 4px solid var(--amarelo); }
+.numeros-camara strong { display: block; font: 700 2rem/1 var(--sans); font-variant-numeric: tabular-nums; }
+.numeros-camara span { font-size: .85rem; color: var(--mudo); }
+@media (max-width: 640px) { .numeros-camara { grid-template-columns: repeat(2, 1fr); } }
+.barras-etapas { display: grid; gap: 8px; max-width: 640px; margin: 12px 0; }
+.barras-etapas .etapa { display: grid; grid-template-columns: minmax(110px, 190px) 1fr 48px; align-items: center; gap: 10px; font-size: .92rem; }
+.et-barra { height: 14px; background: var(--painel); }
+.et-barra i { display: block; height: 100%; background: var(--destaque); }
+.etapa-aprovado .et-barra i { background: #2f8a4e; }
+.etapa-veto .et-barra i, .etapa-arquivado .et-barra i { background: var(--mudo); }
+.et-n { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+.ranking-camara .num, .comparativo .num { text-align: right; font-variant-numeric: tabular-nums; }
+.oculto-ranking { display: none; }
+.link-autor { font: inherit; color: var(--destaque); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.lista-projetos-cidade { list-style: none; padding: 0; margin: 8px 0 16px; }
+.lista-projetos-cidade li { padding: 14px 0; border-bottom: 1px solid var(--borda); }
+.lista-projetos-cidade p { margin: 6px 0; overflow-wrap: anywhere; }
+.pc-num { font: 700 .8rem/1 var(--sans); letter-spacing: .04em; text-transform: uppercase; margin-right: 8px; }
+.pc-etapa { font: 600 .72rem/1 var(--sans); padding: 3px 7px; background: var(--destaque-suave); color: var(--destaque); white-space: nowrap; }
+.pc-etapa.et-aprovado { background: #e3f3e8; color: #1f6b3a; }
+.pc-etapa.et-arquivado, .pc-etapa.et-veto { background: var(--painel); color: var(--mudo); }
+.etapa-lei .et-barra i { background: #1f6b3a; }
+.etapa-retirado .et-barra i, .etapa-rejeitado .et-barra i { background: var(--mudo); }
+.pc-etapa.et-lei { background: #1f6b3a; color: #fff; }
+.pc-etapa.et-retirado, .pc-etapa.et-rejeitado { background: var(--painel); color: var(--mudo); }
+.lista-projetos-cidade .byline a { color: var(--destaque); }
