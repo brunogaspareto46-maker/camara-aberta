@@ -47,7 +47,7 @@
   {
    "nome": "Cláudio Ávila",
    "partido": "AVANTE",
-   "projetos": 33,
+   "projetos": 37,
    "aprovados": 8
   },
   {
@@ -125,11 +125,268 @@
   {
    "nome": "Vitalina Gonçalves",
    "partido": "PT",
-   "projetos": 15,
+   "projetos": 16,
    "aprovados": 9
   }
  ],
  "proposicoes": [
+  {
+   "id": "PL-114-2026",
+   "tipo": "PL",
+   "numero": "114",
+   "ano": 2026,
+   "ementa": "Institui o Programa Armazém Solidário no Município de Gravataí, destinado à promoção da segurança alimentar e nutricional e ao acesso a alimentos a preços acessíveis, e dá outras providências.",
+   "autores": [
+    "Cláudio Ávila"
+   ],
+   "situacao": "em_tramitacao",
+   "justificativa": "Esta proposição tem por finalidade instituir o Programa Armazém Solidário\nno Município de Gravataí, como instrumento de promoção da segurança alimentar e\nnutricional e de ampliação do acesso da população de baixa renda a alimentos\nessenciais a preços acessíveis.\n        A alimentação adequada constitui direito social fundamental e condição\nindispensável à dignidade humana. Entretanto, a elevação dos preços dos\n\f            ESTADO DO RIO GRANDE DO SUL\n\n            CÂMARA MUNICIPAL DE GRAVATAÍ\n            AV. DOUTOR JOSÉ LOUREIRO DA SILVA, 2597 - CEP 94010-001 FONE: (51) 3484-8800\n\n\n\n\nalimentos, especialmente daqueles que compõem a base da alimentação cotidiana\ndas famílias, representa um dos principais fatores de comprometimento do\n\n\n\n\norçamento doméstico, atingindo de maneira mais intensa as pessoas em situação de\nvulnerabilidade socioeconômica.\n            O aumento do custo de vida, associado à insuficiência de renda, dificulta o\nacesso regular a alimentos em quantidade e qualidade adequadas, levando muitas\nfamílias a reduzir o consumo de produtos essenciais, substituir alimentos saudáveis\npor opções de menor valor nutricional ou comprometer outras despesas\nindispensáveis à manutenção do lar.\n            Essa realidade evidencia a necessidade de iniciativas públicas que\n\n\n\n\ncontribuam para a redução dos obstáculos econômicos ao acesso à alimentação,\nespecialmente em relação aos alimentos in natura, como frutas, verduras e legumes,\ncujo consumo é fundamental para a promoção da saúde e da qualidade de vida.\n            Nesse contexto, o Programa Armazém Solidário busca oferecer uma\nalternativa concreta de abastecimento às famílias de baixa renda, mediante a\ncomercialização de alimentos e produtos essenciais a preços inferiores aos\npraticados no comércio convencional.\n            A proposta não pretende substituir os mecanismos existentes de assistência\nsocial ou interferir indevidamente na dinâmica do comércio local, mas estabelecer\numa política pública complementar, capaz de ampliar as possibilidades de acesso da\npopulação a alimentos de qualidade, com economia efetiva para o orçamento\nfamiliar.\n            A iniciativa também prevê a possibilidade de parcerias com produtores\nrurais, agricultores familiares, cooperativas e demais fornecedores, estimulando a\naquisição de alimentos locais, contribuindo para o fortalecimento da economia do\nMunicípio e favorecendo a redução dos custos de abastecimento.\n            Outro aspecto relevante consiste na definição de critérios objetivos de\nacesso, priorizando famílias inscritas no Cadastro Único, pessoas em situação de\nvulnerabilidade e grupos familiares que enfrentam maiores dificuldades para\nassegurar uma alimentação adequada.\n\f                                              ESTADO DO RIO GRANDE DO SUL\n\n                                              CÂMARA MUNICIPAL DE GRAVATAÍ\n                                              AV. DOUTOR JOSÉ LOUREIRO DA SILVA, 2597 - CEP 94010-001 FONE: (51) 3484-8800\n\n\n\n\n                                              A proposta estabelece, ainda, diretrizes para a comercialização dos\n                                   produtos,     a   transparência   dos   preços,   a   qualidade   dos   alimentos   e o\n\n\n\n\n                                   acompanhamento dos resultados, buscando assegurar que o Programa seja\n                                   executado com responsabilidade, eficiência e efetivo atendimento ao interesse\n                                   público.\n                                              Dessa forma, o Armazém Solidário representa uma medida de caráter social\n                                   e econômico, voltada à proteção da dignidade das famílias, à promoção da\n                                   alimentação saudável e à redução dos impactos da elevação do custo dos alimentos\n                                   sobre a população mais vulnerável.\n\n\n\n\n\n\n\n\nPowered by TCPDF (www.tcpdf.org)",
+   "data": "30/11/2026",
+   "url": "https://www.cmgravatai.rs.gov.br/documento/projeto-de-lei-114-2026-369349",
+   "situacao_texto": "Protocolado em 30/11/2026",
+   "situacao_evidencia": "Protocolado em 30/11/2026",
+   "movimentacoes": [
+    {
+     "data": "30/11/2026",
+     "hora": "",
+     "texto": "Protocolado"
+    }
+   ],
+   "importancia": 3,
+   "importancia_motivo": "Programa de alimentos a preço acessível, mas apenas autorizativo.",
+   "redacao_nota": 80.0,
+   "redacao_problemas": [
+    "Os artigos trazem rubricas no próprio número (Art. 1º – Da instituição e dos objetivos), fora do padrão da técnica legislativa.",
+    "O objetivo do Programa está disperso em parágrafos do art. 1º em vez de no caput."
+   ],
+   "analise_fonte": "claude",
+   "alertas": [],
+   "impacto": "neutro",
+   "impacto_resumo": "Institui o Programa Armazém Solidário, que autoriza a prefeitura a abrir unidades, fixas ou móveis, ou firmar parcerias para vender alimentos a preços abaixo do mercado a famílias de baixa renda, com prioridade ao CadÚnico e à agricultura familiar. O texto é autorizativo: a implantação depende de planejamento, viabilidade e orçamento do Executivo.",
+   "impacto_a_favor": [
+    "Prioriza famílias do CadÚnico, com crianças, idosos ou pessoas com deficiência, e alimentos in natura.",
+    "Estimula a compra de alimentos da agricultura familiar e de produtores locais."
+   ],
+   "impacto_atencao": [
+    {
+     "criterio": "servicos",
+     "ponto": "Todas as ações dependem de o Executivo decidir implantar; a lei não cria obrigação nem prazo."
+    },
+    {
+     "criterio": "orcamento",
+     "ponto": "Permite parcerias com empresas privadas sem definir regras de seleção ou de preço."
+    }
+   ],
+   "impacto_confirmacao": "",
+   "temas": [
+    "economia",
+    "saude"
+   ]
+  },
+  {
+   "id": "PL-113-2026",
+   "tipo": "PL",
+   "numero": "113",
+   "ano": 2026,
+   "ementa": "Institui a Política Municipal de Universalização do Acesso à Tarifa Social de Água e Esgoto, denominada Água Social, estabelece mecanismos de busca ativa, integração cadastral, orientação, transparência e proteção dos direitos dos consumidores no Município de Gravataí.",
+   "autores": [
+    "Cláudio Ávila"
+   ],
+   "situacao": "em_tramitacao",
+   "justificativa": "Esta proposição tem por finalidade assegurar que todas as famílias de\nGravataí que preencham os requisitos legais da Tarifa Social de Água e Esgoto\ntenham acesso efetivo ao benefício.\n\f          ESTADO DO RIO GRANDE DO SUL\n\n          CÂMARA MUNICIPAL DE GRAVATAÍ\n          AV. DOUTOR JOSÉ LOUREIRO DA SILVA, 2597 - CEP 94010-001 FONE: (51) 3484-8800\n\n\n\n\n          A Lei Federal nº 14.898/2024 representou importante avanço na proteção\neconômica das famílias brasileiras em situação de vulnerabilidade, estabelecendo\ncritérios nacionais de acesso à tarifa social e determinando a inclusão automática\n\n\n\n\ndos beneficiários.\n          Entretanto, a existência formal de um direito não garante, por si só, sua\nefetiva concretização.\n          Divergências cadastrais, dificuldades de acesso à informação, questões\nrelacionadas à titularidade das contas e obstáculos administrativos podem impedir\nque famílias legalmente elegíveis recebam o desconto a que fazem jus.\n          A presente proposição busca superar essas dificuldades mediante a\n\n\n\n\ninstituição de uma política municipal permanente de busca ativa, integração\ncadastral, orientação, transparência e proteção dos consumidores.\n          A atuação municipal deverá ser voltada à identificação daqueles que\npossuem direito ao benefício, evitando que a vulnerabilidade econômica seja\nagravada justamente pela dificuldade de acesso aos instrumentos de proteção\nsocial.\n          Não se pretende criar novo benefício tarifário, alterar contratos de\nconcessão, interferir nas competências regulatórias ou estabelecer subsídios\ncusteados diretamente pelo Município.\n          Busca-se assegurar a efetividade de um direito já reconhecido pela\nlegislação federal, mediante instrumentos de cooperação institucional e proteção dos\nconsumidores.\n\n\n          A proposta encontra fundamento nos artigos 5º, inciso XXXII, 23, inciso IX,\n30, incisos I e II, e 170, inciso V, da Constituição Federal, na Lei Federal nº\n14.898/2024, no Código de Defesa do Consumidor e na legislação nacional de\nsaneamento básico.\n          Quanto à iniciativa parlamentar, a proposição estabelece objetivos, diretrizes\ne mecanismos gerais de proteção social e defesa dos consumidores, sem criar\nórgãos, cargos ou alterações no regime jurídico dos servidores públicos, observando\n\f                                          ESTADO DO RIO GRANDE DO SUL\n\n                                          CÂMARA MUNICIPAL DE GRAVATAÍ\n                                          AV. DOUTOR JOSÉ LOUREIRO DA SILVA, 2597 - CEP 94010-001 FONE: (51) 3484-8800\n\n\n\n\n                                   os parâmetros estabelecidos pelo Supremo Tribunal Federal no Tema 917 da\n                                   repercussão geral.\n                                          O acesso à água constitui condição indispensável à dignidade humana, à\n\n\n\n\n                                   saúde e à qualidade de vida.\n                                          Não basta garantir o desconto na legislação. É necessário assegurar que ele\n                                   efetivamente alcance a conta de água das famílias que dele necessitam.\n\n\n\n\n\n\n\n\nPowered by TCPDF (www.tcpdf.org)",
+   "data": "30/11/2026",
+   "url": "https://www.cmgravatai.rs.gov.br/documento/projeto-de-lei-113-2026-369347",
+   "situacao_texto": "Protocolado em 30/11/2026",
+   "situacao_evidencia": "Protocolado em 30/11/2026",
+   "movimentacoes": [
+    {
+     "data": "30/11/2026",
+     "hora": "",
+     "texto": "Protocolado"
+    }
+   ],
+   "importancia": 4,
+   "importancia_motivo": "Pode ampliar o acesso de famílias de baixa renda ao desconto na conta de água.",
+   "redacao_nota": 90.0,
+   "redacao_problemas": [],
+   "analise_fonte": "claude",
+   "alertas": [],
+   "impacto": "positivo",
+   "impacto_resumo": "Cria a política Água Social para fazer a tarifa social de água e esgoto chegar a todas as famílias com direito, prevista em lei federal de 2024. Prevê busca ativa com cruzamento do CadÚnico e de cadastros municipais, cooperação com a concessionária para inclusão automática, orientação sobre cobranças indevidas e divulgação semestral de quantas famílias são atendidas e quantas ainda ficam de fora.",
+   "impacto_a_favor": [
+    "Busca ativa das famílias que têm direito ao desconto e não recebem, sem custo de subsídio para o Município.",
+    "Obriga a divulgação semestral de dados sobre cobertura da tarifa social, permitindo fiscalizar a concessionária.",
+    "Prevê encaminhamento de cobranças indevidas e exigências documentais além das previstas na lei federal."
+   ],
+   "impacto_atencao": [
+    {
+     "criterio": "servicos",
+     "ponto": "A cooperação com a concessionária é facultativa (o Município poderá celebrar), e a eficácia depende dela e da agência reguladora."
+    }
+   ],
+   "impacto_confirmacao": "2 de 2 avaliações",
+   "temas": [
+    "economia",
+    "gestao"
+   ]
+  },
+  {
+   "id": "PL-112-2026",
+   "tipo": "PL",
+   "numero": "112",
+   "ano": 2026,
+   "ementa": "Institui o Estatuto Municipal do Voluntariado, estabelece critérios para o reconhecimento institucional das organizações voluntárias, institui a Certificação Municipal de Relevância Social do Voluntariado e dá outras providências.",
+   "autores": [
+    "Cláudio Ávila"
+   ],
+   "situacao": "em_tramitacao",
+   "justificativa": "Esta proposição objetiva instituir critérios de reconhecimento e valorização\ndas organizações voluntárias que desenvolvem atividades de relevante interesse\npúblico no Município de Gravataí.\n        Busca-se estabelecer mecanismos concretos de certificação, regularização\ne cooperação institucional, valorizando organizações que contribuem historicamente\npara a proteção da vida, a assistência social, o atendimento à população em\nsituação de vulnerabilidade e outras atividades de interesse coletivo.\n\f                                           ESTADO DO RIO GRANDE DO SUL\n\n                                           CÂMARA MUNICIPAL DE GRAVATAÍ\n                                           AV. DOUTOR JOSÉ LOUREIRO DA SILVA, 2597 - CEP 94010-001 FONE: (51) 3484-8800\n\n\n\n\n                                           A proposta reconhece a experiência acumulada por essas organizações e\n                                   estabelece condições para sua participação em iniciativas de cooperação com o\n\n\n\n\n                                   Poder Público, observadas as exigências legais aplicáveis.\n                                           Especial relevância possui a possibilidade de reconhecimento provisório de\n                                   organizações      historicamente     consolidadas     que    apresentem   pendências\n                                   administrativas passíveis de regularização, permitindo uma atuação orientada à\n                                   construção   de      soluções   juridicamente   possíveis,   sem   afastar as normas\n                                   indispensáveis à proteção da vida, da saúde e da segurança da população.\n                                           A proposição fundamenta-se nos artigos 3º, inciso I, e 30, incisos I e II, da\n                                   Constituição Federal, na Lei Federal nº 9.608/1998 e na Lei Federal nº 13.019/2014,\n\n\n\n\n                                   observados os princípios da segurança jurídica, proporcionalidade, eficiência e\n                                   interesse público.\n                                           A iniciativa busca fortalecer a participação popular e a solidariedade,\n                                   valorizando o voluntariado e ampliando as possibilidades de atendimento às\n                                   necessidades da população.\n                                           Diante do exposto, submetemos a presente proposição à apreciação dos\n                                   nobres pares.\n\n\n\n\nPowered by TCPDF (www.tcpdf.org)",
+   "data": "30/11/2026",
+   "url": "https://www.cmgravatai.rs.gov.br/documento/projeto-de-lei-112-2026-369344",
+   "situacao_texto": "Protocolado em 30/11/2026",
+   "situacao_evidencia": "Protocolado em 30/11/2026",
+   "movimentacoes": [
+    {
+     "data": "30/11/2026",
+     "hora": "",
+     "texto": "Protocolado"
+    }
+   ],
+   "importancia": 3,
+   "importancia_motivo": "Cria certificação para organizações voluntárias, incluindo grupos de resgate, sem efeito direto imediato para a população.",
+   "redacao_nota": 90.0,
+   "redacao_problemas": [],
+   "analise_fonte": "claude",
+   "alertas": [],
+   "impacto": "neutro",
+   "impacto_resumo": "Cria o Estatuto Municipal do Voluntariado e uma certificação para organizações voluntárias de interesse público, inclusive grupos de resgate e atendimento pré-hospitalar. Prevê certificação provisória de até 180 dias para entidades com mais de 5 anos de atuação e pendências a regularizar, e proíbe usar voluntários para substituir servidores.",
+   "impacto_a_favor": [
+    "Proíbe expressamente usar o voluntariado para substituir servidores públicos ou profissionais habilitados.",
+    "Oferece caminho de regularização a organizações comunitárias antigas, com plano e prazo."
+   ],
+   "impacto_atencao": [
+    {
+     "criterio": "saude",
+     "ponto": "A certificação provisória de entidades com pendências, combinada à cooperação em atendimento pré-hospitalar, exige cuidado para não legitimar serviços sem as exigências sanitárias e de regulação médica."
+    },
+    {
+     "criterio": "servicos",
+     "ponto": "Os benefícios à população são indiretos e dependem de regulamentação e de convênios do Executivo."
+    }
+   ],
+   "impacto_confirmacao": "",
+   "temas": [
+    "participacao",
+    "saude"
+   ]
+  },
+  {
+   "id": "PL-111-2026",
+   "tipo": "PL",
+   "numero": "111",
+   "ano": 2026,
+   "ementa": "Amplia a proteção habitacional emergencial prevista na Lei Municipal nº 3.577, de 22 de dezembro de 2014, institui a Política Municipal de Proteção Habitacional Emergencial, denominada Lei da Retomada, e dá outras providências.",
+   "autores": [
+    "Cláudio Ávila"
+   ],
+   "situacao": "em_tramitacao",
+   "justificativa": "A presente proposição tem por finalidade ampliar e modernizar a política\nmunicipal de aluguel social, estabelecendo instrumentos de proteção habitacional às\npessoas e famílias que, em circunstâncias emergenciais e involuntárias, sejam\nprivadas de suas condições de moradia.\n\f                                            ESTADO DO RIO GRANDE DO SUL\n\n                                            CÂMARA MUNICIPAL DE GRAVATAÍ\n                                            AV. DOUTOR JOSÉ LOUREIRO DA SILVA, 2597 - CEP 94010-001 FONE: (51) 3484-8800\n\n\n\n\n                                            A perda de uma residência representa muito mais do que a privação de um\n                                   patrimônio material. Significa a ruptura da segurança familiar, da estabilidade\n                                   emocional e das condições mínimas necessárias ao exercício da dignidade humana.\n\n\n\n\n                                            Famílias atingidas por incêndios, enchentes, desabamentos e interdições\n                                   habitacionais necessitam de respostas imediatas do Poder Público.\n                                            Da mesma forma, mulheres vítimas de violência doméstica frequentemente\n                                   encontram dificuldades para romper ciclos de violência justamente em razão da\n                                   inexistência de alternativas habitacionais.\n                                            A presente proposta amplia as hipóteses de concessão do aluguel social,\n                                   moderniza seus critérios de elegibilidade, estabelece mecanismos de atualização\n\n\n\n\n                                   monetária e prevê parâmetros de agilidade no atendimento.\n                                            A exigência de residência prolongada no Município não se revela adequada\n                                   à natureza emergencial da proteção pretendida. Uma pessoa que efetivamente\n                                   reside   em    Gravataí    e   perde    sua   moradia    necessita   de    atendimento\n                                   independentemente do número de anos em que esteja estabelecida na cidade.\n                                            Também se objetiva assegurar que a perda de documentos, a informalidade\n                                   das relações habitacionais ou a ausência de cadastramento prévio não constituam\n                                   obstáculos insuperáveis ao acesso à proteção estatal.\n                                            A proposição encontra fundamento nos artigos 1º, inciso III, 6º, 23, inciso IX,\n                                   30, incisos I e II, e 203 da Constituição Federal, na Lei Federal nº 8.742/1993, na Lei\n                                   Federal nº 12.608/2012 e na Lei Federal nº 11.340/2006.\n                                            O direito à moradia não pode ser compreendido exclusivamente como a\n                                   construção ou aquisição de unidades habitacionais. Compreende, igualmente, a\n                                   proteção das famílias diante de acontecimentos que comprometam sua possibilidade\n                                   imediata de permanecer em segurança.\n                                            A Lei da Retomada pretende assegurar que a perda involuntária de uma\n                                   residência não resulte no abandono social de uma família.\n\n\n\n\nPowered by TCPDF (www.tcpdf.org)",
+   "data": "30/11/2026",
+   "url": "https://www.cmgravatai.rs.gov.br/documento/projeto-de-lei-111-2026-369339",
+   "situacao_texto": "Protocolado em 30/11/2026",
+   "situacao_evidencia": "Protocolado em 30/11/2026",
+   "movimentacoes": [
+    {
+     "data": "30/11/2026",
+     "hora": "",
+     "texto": "Protocolado"
+    }
+   ],
+   "importancia": 4,
+   "importancia_motivo": "Amplia o aluguel social para famílias que perdem a moradia em enchentes, incêndios ou por violência doméstica.",
+   "redacao_nota": 85.0,
+   "redacao_problemas": [
+    "Após a data, o texto da lei não traz o nome do vereador autor, que só aparece no manifesto de assinatura eletrônica."
+   ],
+   "analise_fonte": "claude",
+   "alertas": [],
+   "impacto": "positivo",
+   "impacto_resumo": "Cria a Lei da Retomada, que amplia o aluguel social emergencial: atende famílias que perderam a moradia por enchente, incêndio, desabamento, interdição ou violência doméstica, com valor de até R$ 1.000 por mês corrigido pelo IPCA, por até 6 meses prorrogáveis. Dispensa tempo mínimo de residência e inscrição prévia no CadÚnico, prevê decisão em até 5 dias úteis e divulgação de dados do programa.",
+   "impacto_a_favor": [
+    "Inclui mulheres vítimas de violência doméstica que precisam sair de casa entre os casos atendidos.",
+    "Não exige declaração de emergência ou calamidade nem tempo mínimo de residência, o que agiliza o atendimento em enchentes e incêndios.",
+    "Fixa prazo de até 5 dias úteis para a decisão e obriga a prefeitura a divulgar quantos benefícios concede e quanto tempo leva."
+   ],
+   "impacto_atencao": [
+    {
+     "criterio": "orcamento",
+     "ponto": "Cria despesa continuada por iniciativa parlamentar; o custeio depende de dotação orçamentária, e o projeto pode ser contestado por vício de iniciativa."
+    },
+    {
+     "criterio": "servicos",
+     "ponto": "Só entra em vigor no exercício seguinte ao da publicação."
+    }
+   ],
+   "impacto_confirmacao": "2 de 2 avaliações",
+   "temas": [
+    "mulheres",
+    "seguranca"
+   ]
+  },
+  {
+   "id": "PL-110-2026",
+   "tipo": "PL",
+   "numero": "110",
+   "ano": 2026,
+   "ementa": "Altera a Lei Municipal nº 5.146, de 18 de novembro de 2026, para assegurar o pagamento direto, em parcela única, da gratificação natalina de 2026 aos beneficiários em situação de inadimplência bancária ou com inscrição em cadastro de inadimplentes.",
+   "autores": [
+    "Vitalina Gonçalves"
+   ],
+   "situacao": "em_tramitacao",
+   "justificativa": "A vereadora Vitalina Gonçalves, integrante da Bancada do PT, com\nassento nesta Casa Legislativa, vem apresentar para deliberação plenária o\n\f                                          ESTADO DO RIO GRANDE DO SUL\n\n                                          CÂMARA MUNICIPAL DE GRAVATAÍ\n                                          AV. DOUTOR JOSÉ LOUREIRO DA SILVA, 2597 - CEP 94010-001 FONE: (51) 3484-8800\n\n\n\n\n                                   presente Projeto de Lei que visa proteger os servidores e demais beneficiários\n                                   quanto ao recebimento da gratificação natalina de 2026.\n\n\n\n\n                                               A primeira medida assegura o pagamento do valor líquido da\n                                   gratificação diretamente pelo Município, em parcela única, até 20 de dezembro de\n                                   2026, ao beneficiário que declare estar inadimplente perante instituição integrante do\n                                   Sistema Financeiro Nacional ou inscrito em cadastro de inadimplentes. A\n                                   autodeclaração será suficiente para o enquadramento. Seu processamento caberá à\n                                   Administração, com acesso restrito à informação e controle para evitar duplicidade\n                                   de pagamento.\n\n\n\n\n                                                A segunda medida atribui exclusivamente ao Município a obrigação de\n                                   pagar a operação perante a instituição financeira. Na redação vigente, a operação é\n                                   contratada pelo beneficiário e a lei prevê que o Município indenize a totalidade de\n                                   seus valores. Se o contrato bancário identificar o servidor como devedor, o\n                                   compromisso municipal de indenização, por si só, não o exonera perante o credor.\n\n                                               A proposta exige que o banco reconheça expressamente o Município\n                                   como único devedor desde a formalização da operação. A identificação individual do\n                                   servidor servirá à adesão e à liberação do crédito correspondente à sua gratificação.\n                                   Com isso, eventual atraso, insuficiência ou ausência de repasse municipal deverá\n                                   ser tratado entre o Município e a instituição financeira. O servidor ficará protegido\n                                   contra cobrança, débito em conta, desconto em folha, protesto ou negativação\n                                   decorrentes da operação.\n\n\n\n\nPowered by TCPDF (www.tcpdf.org)",
+   "data": "27/11/2026",
+   "url": "https://www.cmgravatai.rs.gov.br/documento/projeto-de-lei-110-2026-369306",
+   "situacao_texto": "Protocolado em 27/11/2026",
+   "situacao_evidencia": "Protocolado em 27/11/2026",
+   "movimentacoes": [
+    {
+     "data": "27/11/2026",
+     "hora": "",
+     "texto": "Protocolado"
+    }
+   ],
+   "importancia": 4,
+   "importancia_motivo": "Define como servidores com nome negativado recebem o 13º de 2026 e protege o funcionalismo contra cobrança do banco.",
+   "redacao_nota": 85.0,
+   "redacao_problemas": [
+    "Os dispositivos acrescentados (art. 2º-A e art. 5º-A) não trazem a marca (AC), enquanto a alteração do art. 2º traz (NR).",
+    "O parágrafo único do art. 5º-A aparece emendado ao caput, sem quebra de linha."
+   ],
+   "analise_fonte": "claude",
+   "alertas": [],
+   "impacto": "positivo",
+   "impacto_resumo": "Segunda proposta da vereadora sobre o 13º parcelado: garante que o servidor com nome negativado ou dívida em banco receba o 13º de 2026 direto da prefeitura, em parcela única, até 20 de dezembro, bastando uma autodeclaração. E determina que só o Município responda ao banco pelo empréstimo do 13º, proibindo cobrança ou negativação do servidor se a prefeitura atrasar.",
+   "impacto_a_favor": [
+    "Protege quem não conseguiria o empréstimo por estar com o nome sujo, garantindo o 13º integral em dezembro sem precisar provar a recusa do banco.",
+    "Basta autodeclaração, sem exigência de documentos, o que reduz a burocracia para o servidor.",
+    "Deixa explícito que o Município é o único devedor perante o banco, inclusive por juros, IOF e encargos de atraso."
+   ],
+   "impacto_atencao": [
+    {
+     "criterio": "competencia",
+     "ponto": "Lei de iniciativa parlamentar que altera a forma e o prazo de pagamento de despesa com pessoal e impõe obrigações à instituição financeira pode ser contestada por vício de iniciativa."
+    },
+    {
+     "criterio": "servicos",
+     "ponto": "O efeito depende de aprovação e sanção antes de 20 de dezembro de 2026."
+    }
+   ],
+   "impacto_confirmacao": "2 de 2 avaliações",
+   "temas": [
+    "gestao",
+    "financas"
+   ]
+  },
   {
    "id": "PLE-91-2026",
    "tipo": "PLE",
