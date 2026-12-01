@@ -618,6 +618,4 @@ a.cartao-camara:hover { border-color: var(--destaque); }
 .pc-etapa.et-lei { background: #1f6b3a; color: #fff; }
 .pc-etapa.et-retirado, .pc-etapa.et-rejeitado { background: var(--painel); color: var(--mudo); }
 .lista-projetos-cidade .byline a { color: var(--destaque); }
-.abas-gravatai { margin: 0 0 22px; flex-wrap: wrap; }
-@media (max-width: 480px) { .abas-gravatai a { padding: 8px 10px; font-size: .78rem; } }
-.abas-gravatai a { white-space: nowrap; }
+.cartao-camara small { font: 400 .92rem/1.4 var(--sans); }
