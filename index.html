@@ -202,6 +202,7 @@
     if (i < texto.length) alvo.appendChild(document.createTextNode(texto.slice(i)));
   }
   var RE_MARCA_AUDIO = /^\[(á|a)udio\]$/i;      // linha "[áudio]": o player entra nesse ponto do texto
+  var RE_MARCA_VIDEO = /^\[v(í|i)deo\]$/i;      // linha "[vídeo]": o vídeo entra nesse ponto do texto
   function temMarcaAudio(texto) {
     return String(texto || "").split(/\n\s*\n/).some(function (b) { return RE_MARCA_AUDIO.test(b.trim()); });
   }
@@ -252,6 +253,16 @@
         var au = n ? blocoAudio(n) : null;
         if (au) alvo.appendChild(au);
         else if (!n) alvo.appendChild(el("p", "audio-marcador", "🎧 O áudio aparece aqui"));   // prévia do editor
+        return;
+      }
+      if (RE_MARCA_VIDEO.test(bloco)) {
+        var vu = n && n.video ? urlFoto(n.video) : null;
+        if (vu) {
+          var fig = el("figure", "video-materia"), v = document.createElement("video");
+          v.controls = true; v.preload = "metadata"; v.setAttribute("playsinline", ""); v.src = vu; fig.appendChild(v);
+          if (n.video_legenda) fig.appendChild(el("figcaption", null, n.video_legenda));
+          alvo.appendChild(fig);
+        } else if (!n) alvo.appendChild(el("p", "audio-marcador", "🎬 O vídeo aparece aqui"));
         return;
       }
       var linhas = bloco.split("\n").map(function (l) { return l.trim(); }).filter(Boolean);
