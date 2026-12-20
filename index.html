@@ -116,6 +116,10 @@
     
   </div>
   <div id="nt-editor-slot"></div>
+  <form class="nt-busca" id="nt-busca" role="search" onsubmit="return false">
+    <label for="nt-busca-campo" class="sr-only">Buscar notícias</label>
+    <input type="search" id="nt-busca-campo" placeholder="Buscar notícias: UPA, 13º, Mercado Público…" autocomplete="off" enterkeyhint="search">
+  </form>
   <div class="nt-cidades" id="nt-cidades" role="group" aria-label="Filtrar por cidade" hidden></div>
   <div class="capa" id="nt-capa">
     <div class="capa-vazia"><p id="nt-estado">Carregando as publicações…</p></div>
@@ -331,9 +335,45 @@
       caixaCidades.appendChild(b);
     });
   }
+  // ---------- busca (título, linha fina, texto, autor, categoria e cidade; ignora acentos e maiúsculas) ----------
+  var termoBusca = "", campoBusca = document.getElementById("nt-busca-campo");
+  function normalizar(t) { return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  function textoBusca(n) {
+    if (!n._busca) n._busca = normalizar([n.titulo, n.linha_fina, n.autor, n.categoria, cidadeDe(n), rotuloTipo(n), n.corpo].join(" "));
+    return n._busca;
+  }
+  if (campoBusca) {
+    var tBusca = null;
+    campoBusca.addEventListener("input", function () {
+      clearTimeout(tBusca);
+      tBusca = setTimeout(function () { termoBusca = campoBusca.value.trim(); renderCapa(); }, 150);
+    });
+  }
+  function renderBusca(base) {
+    var palavras = normalizar(termoBusca).split(/\s+/).filter(Boolean);
+    // cada palavra tem de começar uma palavra do texto ("upa" acha "UPA", não "ocupa")
+    var res = palavras.map(function (w) { return new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")); });
+    var achados = base.filter(function (n) { var t = textoBusca(n); return res.every(function (r) { return r.test(t); }); });
+    var cab = el("p", "nt-busca-total", achados.length ? (achados.length === 1 ? "1 publicação encontrada" : achados.length + " publicações encontradas")
+                                                       : "Nenhuma publicação encontrada para “" + termoBusca + "”.");
+    capa.appendChild(cab);
+    var ul = el("ul", "nt-resultados");
+    achados.forEach(function (n) {
+      var li = el("li");
+      li.appendChild(el("span", "rotulo-cat", rotulo(n)));
+      var a = el("a", "titulo", n.titulo); a.href = hrefMateria(n); li.appendChild(a);
+      if (n.linha_fina) li.appendChild(el("p", null, n.linha_fina));
+      li.appendChild(el("span", "byline", byline(n)));
+      ul.appendChild(li);
+    });
+    if (achados.length) capa.appendChild(ul);
+    mais.hidden = true;
+  }
   function renderCapa() {
     capa.textContent = "";
     var base = filtroCidade ? itens.filter(function (n) { return cidadeDe(n) === filtroCidade; }) : itens;
+    capa.classList.toggle("buscando", !!termoBusca);
+    if (termoBusca) { renderBusca(base); return; }
     var noticias = base.filter(function (n) { return n.tipo !== "opiniao"; });
     var opinioes = base.filter(function (n) { return n.tipo === "opiniao"; });
     if (!base.length) {
