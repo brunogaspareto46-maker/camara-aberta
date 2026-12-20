@@ -59,8 +59,8 @@
   {
    "nome": "Dila",
    "partido": "PODE",
-   "projetos": 17,
-   "aprovados": 9
+   "projetos": 19,
+   "aprovados": 10
   },
   {
    "nome": "Fábio Ávila",
@@ -83,8 +83,8 @@
   {
    "nome": "Marcia Becker",
    "partido": "PSDB",
-   "projetos": 17,
-   "aprovados": 7
+   "projetos": 19,
+   "aprovados": 8
   },
   {
    "nome": "Mario Peres",
@@ -229028,7 +229028,8 @@
    "ano": 2026,
    "ementa": "ALTERA A LEI Nº 3.691, DE 21 DE OUTUBRO DE 2015, QUE DISPÕE SOBRE AS VIAGENS OFICIAIS, A SOLICITAÇÃO, A CONCESSÃO E A PRESTAÇÃO DE CONTAS DE DIÁRIAS PERCEBIDAS POR VEREADORES E SERVIDORES DO PODER LEGISLATIVO MUNICIPAL, PARA SIMPLIFICAR A PRESTAÇÃO DE CONTAS DAS DIÁRIAS, ATUALIZAR O SEU ANEXO III E REVOGAR O SEU ART. 7º, E DÁ OUTRAS PROVIDÊNCIAS.",
    "autores": [
-    "Dila Marcia Becker"
+    "Dila",
+    "Marcia Becker"
    ],
    "situacao": "em_tramitacao",
    "justificativa": "",
@@ -229448,7 +229449,8 @@
    "ano": 2026,
    "ementa": "Revisa os valores remuneratórios dos servidores e agentes políticos do Poder Legislativo Municipal e dá outras providências.",
    "autores": [
-    "Dila Marcia Becker"
+    "Dila",
+    "Marcia Becker"
    ],
    "situacao": "aprovado",
    "justificativa": "",
